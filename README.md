@@ -1,56 +1,50 @@
-# Student Academic Dashboard
+# Programming II — Weekly Laboratory Activities
 
-A simple and responsive Student Academic Dashboard developed using HTML and CSS for the Programming II subject.
+## Student Information
+- **Student Name:** Christian Kyle Borres
+- **GitHub Username:** [@pkyle5321-create](https://github.com/pkyle5321-create)
+- **Course and Year Level:** BS Information Technology — First Year
+- **Section:** BSIT 1-B
+- **Subject:** Programming II
+- **Academic Year:** 2026–2027
 
-## Project Description
-
-This project provides a clean and organized dashboard interface where students can view sample academic information, enrolled courses, class schedules, academic progress, and announcements.
-
-The design uses a modern purple color theme with a responsive layout for desktop, tablet, and mobile devices.
-
-## Project Files
-
-- `index.html` – Contains the structure and content of the dashboard.
-- `style.css` – Contains the styling, colors, layout, and responsive design.
-- `README.md` – Provides information and documentation about the project.
+## Repository Description
+This public repository contains my Programming II laboratory activities and programming projects for the semester. Activities are organized by academic term and week for easier navigation and assessment.
 
 ## Technologies Used
-
 - HTML5
 - CSS3
-- Google Fonts
 - Visual Studio Code
-- Git and GitHub
+- Git
+- GitHub
+- Web browser
 
-## Features
+> This activity uses HTML and CSS only. Bootstrap, JavaScript, PHP, and other frameworks are not used.
 
-- Clean and modern dashboard interface
-- Responsive layout for different screen sizes
-- Academic summary cards
-- Course progress indicators
-- Class schedule section
-- Announcements section
-- Organized navigation menu
+## Laboratory Activities
+| Term | Folder | Activity |
+|---|---|---|
+| Prelim | `prelim/week-01/` | Student Academic Dashboard |
+| Midterm | `midterm/` | Activities to be added |
+| Semi-Final | `semi-final/` | Activities to be added |
+| Final | `final/` | Activities to be added |
 
-## How to Run the Project
+## Repository Structure
+```text
+programming-ii/
+├── prelim/
+│   └── week-01/
+│       ├── index.html
+│       ├── style.css
+│       └── README.md
+├── midterm/
+│   └── README.md
+├── semi-final/
+│   └── README.md
+├── final/
+│   └── README.md
+└── README.md
+```
 
-1. Download or clone the project repository.
-2. Open the project folder in Visual Studio Code.
-3. Locate the `index.html` file.
-4. Right-click the file and select **Open with Live Server**, or open it directly in your web browser.
-5. Enjoy viewing the Student Academic Dashboard.
-
-## Author
-
-**Christian Kyle Borres**
-
-BS Information Technology  
-Programming II – First Year
-
-## Project Purpose
-
-This project was created as part of the Programming II academic activity to demonstrate basic knowledge and practical application of HTML and CSS in developing a responsive web interface.
-
----
-
-© 2026 Student Academic Dashboard. All Rights Reserved.
+## Week 1 Status
+Week 1 Hands-On Activity Completed.
