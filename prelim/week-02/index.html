@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive Student Academic Dashboard for Programming II Week 1.">
+  <title>Student Academic Dashboard | Programming II</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#dashboard" aria-label="Student Academic Dashboard home">
+      <span class="brand-icon">A</span>
+      <span>Campus<span class="brand-light">Hub</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#schedule">Class Schedule</a>
+      <a href="#announcements">Announcements</a>
+      <a href="#tasks">Tasks</a>
+    </nav>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">AM</div>
+      <div><strong>Alex Morgan</strong><span>BSIT · First Year</span></div>
+    </div>
+  </header>
+
+  <main class="page" id="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">THURSDAY, DECEMBER 3, 2026</p>
+        <h1>Good day, Alex! <span aria-hidden="true">👋</span></h1>
+        <p class="muted">Here is your academic overview for the current semester.</p>
+      </div>
+      <a class="primary-button" href="#schedule">View class schedule <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="student-panel panel" aria-labelledby="student-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">STUDENT PROFILE</p><h2 id="student-heading">Student Information</h2></div>
+        <span class="status-pill">Currently Enrolled</span>
+      </div>
+      <div class="student-details">
+        <div><span>Student Name</span><strong>Alex Morgan</strong></div>
+        <div><span>Course</span><strong>BS Information Technology</strong></div>
+        <div><span>Year Level</span><strong>First Year</strong></div>
+        <div><span>Section</span><strong>BSIT 1-B</strong></div>
+        <div><span>Academic Year</span><strong>2026–2027</strong></div>
+        <div><span>Semester</span><strong>First Semester</strong></div>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Academic overview">
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon purple">▤</span><span class="trend">This semester</span></div>
+        <p class="summary-label">Total Enrolled Subjects</p><p class="summary-value">6</p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon blue">✦</span><span class="trend">Academic load</span></div>
+        <p class="summary-label">Total Academic Units</p><p class="summary-value">18 <span>units</span></p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon orange">◷</span><span class="trend">Needs attention</span></div>
+        <p class="summary-label">Pending Activities</p><p class="summary-value">3</p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon green">✓</span><span class="trend">Well done</span></div>
+        <p class="summary-label">Completed Activities</p><p class="summary-value">8</p>
+      </article>
+    </section>
+
+    <div class="content-grid">
+      <div class="left-column">
+        <section class="panel" id="subjects">
+          <div class="panel-heading">
+            <div><p class="eyebrow">FIRST SEMESTER</p><h2>Enrolled Subjects</h2><p class="muted">Your subjects and assigned instructors</p></div>
+            <span class="count-label">6 subjects</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Subject Code</th><th>Subject Description</th><th>Instructor</th><th>Units</th></tr></thead>
+              <tbody>
+                <tr><td>CSIT 101</td><td>Introduction to Computing</td><td>Mr. JaypeS</td><td>3</td></tr>
+                <tr><td>PROG 102</td><td>Programming II</td><td>Mr. Almodal
+
+                </td><td>3</td></tr>
+                <tr><td>IT 103</td><td>Computer Systems</td><td>Ms. Betache</td><td>3</td></tr>
+                <tr><td>GE 104</td><td>Purposive Communication</td><td>Ms. Peticion</td><td>3</td></tr>
+                <tr><td>MATH 105</td><td>Mathematics in the Modern World</td><td>Mr. jay</td><td>3</td></tr>
+                <tr><td>PATHFIT 106</td><td>Physical Activities</td><td>Ms. Paler</td><td>3</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel" id="schedule">
+          <div class="panel-heading">
+            <div><p class="eyebrow">WEEKLY OVERVIEW</p><h2>Weekly Class Schedule</h2><p class="muted">Sample class meetings for the week</p></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Day</th><th>Subject</th><th>Time</th><th>Room</th></tr></thead>
+              <tbody>
+                <tr><td>Monday</td><td>Programming II</td><td>8:00–10:00 AM</td><td>Lab 1</td></tr>
+                <tr><td>Tuesday</td><td>Mathematics in the Modern World</td><td>9:00–10:30 AM</td><td>Room 204</td></tr>
+                <tr><td>Wednesday</td><td>Introduction to Computing</td><td>8:00–10:00 AM</td><td>Lab 2</td></tr>
+                <tr><td>Thursday</td><td>Purposive Communication</td><td>1:00–2:30 PM</td><td>Room 205</td></tr>
+                <tr><td>Friday</td><td>Computer Systems</td><td>10:00 AM–12:00 PM</td><td>Lab 1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <aside class="right-column">
+        <section class="panel" id="announcements">
+          <div class="panel-heading"><div><p class="eyebrow">CAMPUS UPDATES</p><h2>Announcements</h2></div><span class="notice-dot" aria-label="New announcements"></span></div>
+          <article class="announcement">
+            <span class="announcement-tag">EXAMINATION</span>
+            <h3>Upcoming Prelim Examination</h3>
+            <p>Review the topics discussed in class and check your examination schedule with your instructors.</p>
+            <time datetime="2026-12-03">December 3, 2026</time>
+          </article>
+          <article class="announcement">
+            <span class="announcement-tag blue-tag">LABORATORY</span>
+            <h3>Laboratory Activity Submission</h3>
+            <p>Upload your Week 1 source code and README documentation to your official GitHub repository.</p>
+            <time datetime="2026-12-02">December 2, 2026</time>
+          </article>
+          <article class="announcement">
+            <span class="announcement-tag green-tag">CLASS UPDATE</span>
+            <h3>Class Schedule Update</h3>
+            <p>Always check the class group for any room changes or announcements from your instructor.</p>
+            <time datetime="2026-12-01">December 1, 2026</time>
+          </article>
+        </section>
+
+        <section class="panel" id="tasks">
+          <div class="panel-heading"><div><p class="eyebrow">STAY ON TRACK</p><h2>Academic Task Reminders</h2><p class="muted">Your current activity checklist</p></div></div>
+          <ul class="task-list">
+            <li><span class="task-status pending">Pending</span><div><strong>Programming II Activity</strong><small>Submit the dashboard project</small></div></li>
+            <li><span class="task-status completed">Completed</span><div><strong>Mathematics Assignment</strong><small>Submitted successfully</small></div></li>
+            <li><span class="task-status pending">Pending</span><div><strong>Reading Assignment</strong><small>Review the assigned reading</small></div></li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+    <footer>Programming II <span>•</span> Academic Year 2026–2027 <span>•</span> Developed by Christian Kyle Borres <span>•</span> BSIT 1-B</footer>
+  </main>
+</body>
+</html>
