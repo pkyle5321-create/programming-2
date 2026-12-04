@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple student academic dashboard built with HTML and CSS.">
+  <title>Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#dashboard" aria-label="Student Dashboard home">
+      <span class="brand-icon">PAC</span>
+      <span>Campus<span class="brand-light">Hub</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#dashboard">Dashboard</a>
+      <a href="#courses">My Courses</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#announcements">Announcements</a>
+    </nav>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">CK</div>
+      <div><strong>CHRISTIAN KYLE R BORRES
+  
+      </strong><span>BS Information Technology</span></div>
+    </div>
+  </header>
+
+  <main id="dashboard" class="page">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">THURSDAY, DECEMBER 3, 2026</p>
+        <h1>Good day, KYLE <span aria-hidden="true">👋</span></h1>
+        <p class="muted">Heres whats happening with your studies today.</p>
+      </div>
+      <a class="primary-button" href="#schedule">View schedule <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="summary-grid" aria-label="Academic summary">
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon purple">▤</span><span class="trend">This semester</span></div>
+        <p class="summary-label">Enrolled courses</p><p class="summary-value">6 <span>courses</span></p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon blue">✓</span><span class="trend">+3 this week</span></div>
+        <p class="summary-label">Completed tasks</p><p class="summary-value">18 <span>of 24</span></p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon green">★</span><span class="trend">Great work!</span></div>
+        <p class="summary-label">Current GPA</p><p class="summary-value">3.72 <span>/ 4.00</span></p>
+      </article>
+      <article class="summary-card">
+        <div class="summary-top"><span class="summary-icon orange">◷</span><span class="trend">Next: 10:30 AM</span></div>
+        <p class="summary-label">Classes today</p><p class="summary-value">3 <span>classes</span></p>
+      </article>
+    </section>
+
+    <div class="content-grid">
+      <section id="courses" class="panel courses-panel">
+        <div class="panel-heading"><div><h2>My courses</h2><p class="muted">Your progress this semester</p></div><a href="#courses">See all <span aria-hidden="true">→</span></a></div>
+        <div class="course-list">
+          <article class="course-row"><div class="course-badge violet">WD</div><div class="course-info"><div class="course-title"><h3>Web Development</h3><span class="course-code">IT 204</span></div><p>Prof. Maria Santos</p><div class="progress-meta"><span>Course progress</span><strong>78%</strong></div><div class="progress"><span class="violet-bar" style="width:78%"></span></div></div><span class="course-arrow">›</span></article>
+          <article class="course-row"><div class="course-badge cyan">DB</div><div class="course-info"><div class="course-title"><h3>Database Management</h3><span class="course-code">IT 202</span></div><p>Prof. Carlo Reyes</p><div class="progress-meta"><span>Course progress</span><strong>64%</strong></div><div class="progress"><span class="cyan-bar" style="width:64%"></span></div></div><span class="course-arrow"></span></article>
+          <article class="course-row"><div class="course-badge amber">PR</div><div class="course-info"><div class="course-title"><h3>Programming II</h3><span class="course-code">IT 206</span></div><p>Prof. Angela Lim</p><div class="progress-meta"><span>Course progress</span><strong>52%</strong></div><div class="progress"><span class="amber-bar" style="width:52%"></span></div></div><span class="course-arrow"></span></article>
+        </div>
+      </section>
+
+      <aside class="right-column">
+        <section id="schedule" class="panel schedule-panel">
+          <div class="panel-heading"><div><h2>Todays schedule</h2><p class="muted">Thursday, December 3</p></div><a href="#schedule" aria-label="See full schedule">•••</a></div>
+          <div class="schedule-list">
+            <article class="schedule-item"><time>10:30<span>AM</span></time><div class="schedule-line purple-line"></div><div><h3>Web Development</h3><p>Room 302 · Prof. Santos</p></div></article>
+            <article class="schedule-item"><time>01:00<span>PM</span></time><div class="schedule-line blue-line"></div><div><h3>Database Management</h3><p>Lab 2 · Prof. Reyes</p></div></article>
+            <article class="schedule-item"><time>03:30<span>PM</span></time><div class="schedule-line orange-line"></div><div><h3>Programming II</h3><p>Room 405 · Prof. Lim</p></div></article>
+          </div>
+        </section>
+
+        <section id="announcements" class="panel announcement-panel">
+          <div class="panel-heading"><div><h2>Announcements</h2><p class="muted">Updates from your classes</p></div><span class="notice-dot" aria-label="New announcement"></span></div>
+          <article class="announcement"><span class="announcement-tag">PROGRAMMING II</span><h3>Lab activity due this Friday</h3><p>Submit your HTML and CSS dashboard through the class repository.</p><time>2 hours ago</time></article>
+          <article class="announcement"><span class="announcement-tag blue-tag">WEB DEVELOPMENT</span><h3>Quiz moved to next week</h3><p>The chapter 6 quiz will take place on Monday.</p><time>Yesterday</time></article>
+        </section>
+      </aside>
+    </div>
+    <footer>Student Academic Dashboard <span>·</span> Programming II</footer>
+  </main>
+</body>
+</html>
