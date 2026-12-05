@@ -1,32 +1,52 @@
-# Hands-On Activity 01 — Student Academic Dashboard
 
-## Activity Description
-This activity involves creating a simple, responsive Student Academic Dashboard using HTML5 and CSS3. It also provides practice in organizing a Programming II GitHub repository, documenting a project, and using basic Git commands to manage source code.
+# Student Academic Dashboard – Week 2
 
-## Activity Objectives
-- Apply previously learned HTML and CSS concepts.
-- Develop a static website with an organized user interface.
-- Create and organize a GitHub repository.
-- Perform basic Git operations and use meaningful commit messages.
-- Prepare README documentation and submit source code through GitHub.
+## Description
+This project is an improved version of the Student Academic Dashboard from Hands-On Activity 01. It uses Bootstrap 5 to create a clean, organized, and responsive dashboard for students.
+
+## Objectives
+- Integrate Bootstrap 5 into the existing project.
+- Apply Bootstrap grid and layout components.
+- Create responsive academic summary cards.
+- Improve tables, buttons, spacing, and alignment.
+- Test the dashboard on mobile, tablet, and desktop screens.
 
 ## Technologies Used
 - HTML5
 - CSS3
+- Bootstrap 5
 - Visual Studio Code
-- Git
-- GitHub
-- Web browser
 
-## Website Features
-- Header and navigation links to the dashboard sections
-- Student information display
-- Four academic overview summary cards
-- Enrolled subjects table with six sample subjects
-- Weekly class schedule table with five sample schedules
-- Three campus announcements
-- Academic task reminders with pending and completed statuses
-- Responsive layout for desktop, tablet, and mobile screens
+## Bootstrap Components and Utilities
+- Container and Grid System
+- Responsive Columns
+- Cards
+- Tables
+- Buttons
+- Flexbox Utilities
+- Spacing Utilities
+- Text and Background Colors
 
-## Learning Reflection
-Through this activity, I practiced organizing an HTML document and styling it with an external CSS file. I also learned how to arrange project files into folders and upload my work to GitHub using Git commands. Creating the dashboard helped me understand how HTML structures content while CSS improves its appearance and responsiveness. I also learned that clear README documentation and meaningful commit messages make a project easier to understand and maintain.
+## Responsive Features
+The dashboard was tested using these screen dimensions:
+
+- Mobile: 375 × 812 px
+- Tablet: 768 × 1024 px
+- Desktop: 1440 × 900 px
+
+## Screenshots
+Screenshots are available in the `screenshots/` folder:
+- mobile-375.png
+- tablet-768.png
+- desktop-1440.png
+
+## Reflection
+Through this activity, I learned how to use Bootstrap 5 to improve the design and responsiveness of a website. I also learned how to use the grid system, cards, tables, and utility classes. Testing the dashboard on different screen sizes helped me understand the importance of responsive web design. This activity improved my knowledge and skills in HTML, CSS, and Bootstrap.
+
+## Hands-On Activity 02 – Bootstrap Student Academic Dashboard
+
+For Week 2, I improved my Student Academic Dashboard using Bootstrap 5. I applied the Bootstrap grid system, responsive cards, tables, buttons, and utility classes.
+
+The dashboard was tested on mobile, tablet, and desktop screen sizes.
+
+Project folder: [Week 2 Dashboard](prelim/week-02/)
